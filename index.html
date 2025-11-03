@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sung Kwang Hoon Portfolio</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="styles/responsive.css">
+  
+  <script src="script/script.js" defer></script>
+</head>
+<body>
+  <!-- ===== 섹션 1: HERO ===== -->
+  <header class="container hero" aria-label="랜딩 히어로">
+    <p class="eyebrow">WELCOME TO MY</p>
+    <h1 class="title">PORTFOLIO</h1>
+    <div class="sign">
+      <span class="role">웹 퍼블리셔</span>
+      <strong class="name">성광훈</strong>
+    </div>
+  </header>
+
+  <!-- ===== 섹션 2: ABOUT ===== -->
+  <section id="about" class="about container" aria-label="About me">
+    <h2 class="section-title">ABOUT ME</h2>
+    <div class="section-rule"></div>
+
+    <div class="about-grid">
+      <!-- 왼쪽: 사진 -->
+      <figure class="photo">
+        <img src="images/me.png" alt="성광훈 본인 사진 — 라인프렌즈 매장 앞에서 촬영">
+      </figure>
+
+      <!-- 오른쪽: 내용 -->
+      <div class="about-cols">
+        <!-- 왼쪽 열 -->
+        <div class="block">
+          <h3>Information</h3>
+          <p class="myname">성광훈</p>
+          <dl class="kv">
+            <dt>생년월일</dt><dd>1994.05.10</dd>
+            <dt>연락처</dt><dd>010-9412-7554</dd>
+            <dt>이메일</dt><dd>skcha93@gmail.com</dd>
+            <dt>Github</dt><dd><a href="https://github.com/SUNGKWANGHOON?tab=repositories" target="_blank" rel="noopener">바로가기</a></dd>
+          </dl>
+
+          <h3 class="mt">Experience</h3>
+          <ul class="list">
+            <li>연대서문 카페 ‘파란’ 창업 및 운영 <br>2023.05 ~ 2025.01</li>
+            <li>일본 워킹홀리데이 및 유학 <br>2014.01 ~ 2023.03</li>
+          </ul>
+        </div>
+
+        <!-- 오른쪽 열 -->
+        <div class="block">
+          <h3>Education</h3>
+          <ul class="list">
+            <li>SBS아카데미 UIUX 반응형 웹디자인&웹퍼블리셔 수료 <br> 2025.04 ~ 2025.09</li>
+            <li>도카이대학 관광학부 졸업 <br> 2016.04 ~ 2023.03</li>
+          </ul>
+
+          <h3 class="mt">Skill</h3>
+          <table class="skilllist" aria-label="자격 및 스킬 획득 연도">
+            <tr>
+              <th scope="row">웹디자인개발기능사</th>
+              <td>2025.09</td>
+            </tr>
+            <tr>
+              <th scope="row">ACP 포토샵</th>
+              <td>2025.07</td>
+            </tr>
+            <tr>
+              <th scope="row">ACP 일러스트레이터</th>
+              <td>2025.07</td>
+            </tr>
+            <tr>
+              <th scope="row">운전면허 2종 보통</th>
+              <td>2024.08</td>
+            </tr>
+            <tr>
+              <th scope="row">JLPT 1급</th>
+              <td>2023.12</td>
+            </tr>
+          </table>
+
+          <div class="skills" aria-label="기술 스택 아이콘">
+            <img src="images/icons/html.png" alt="HTML">
+            <img src="images/icons/css.png" alt="CSS">
+            <img src="images/icons/js.png" alt="JavaScript">
+            <img src="images/icons/ps.png" alt="Photoshop">
+            <img src="images/icons/ai.png" alt="Illustrator">
+            <img src="images/icons/figma.png" alt="Figma">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- ===== 섹션 3: WEB DESIGN ===== -->
+<section id="webdesign" class="webdesign container" aria-label="웹디자인 포트폴리오">
+  <h2 class="section-title">WEB DESIGN</h2>
+  <div class="section-rule"></div>
+
+  <!-- [1] ASUS 데스크톱 버전 -->
+  <div class="project-grid">
+    <!-- 왼쪽: 이미지 -->
+    <div class="project-image">
+      <img src="images/asus_project.png" alt="ASUS 웹 리디자인 메인화면" loading="lazy">
+    </div>
+
+    <!-- 오른쪽: 정보 -->
+    <div class="project-info">
+      <p class="category">컴퓨터 하드웨어 제조</p>
+      <h3 class="project-title">ASUS</h3>
+      <p class="subtitle">리디자인 사이트</p>
+
+      <dl class="detail">
+        <dt>기간</dt><dd>2025.06.09 ~ 2025.06.21 (1인 작업)</dd>
+      </dl>
+      <dl class="detail">
+        <dt>사용 프로그램</dt><dd>HTML5, CSS, JavaScript</dd>
+      </dl>
+      <dl class="detail">
+        <dt>제작 페이지</dt><dd>메인페이지, 서브페이지</dd>
+      </dl>
+
+      <div class="btn-group">
+        <a href="https://www.figma.com/design/osAXtExr8zRTciLGw9VOx5/ASUS-%EB%A6%AC%EB%89%B4%EC%96%BC-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0-1&m=dev&t=NpWZ4gHHJ49aFgif-1" class="btn-outline">와이어프레임</a>
+        <a href="#" class="btn-outline">기획서(준비중)</a>
+        <a href="https://ringgo010.dothome.co.kr/" class="btn-outline">결과물</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- [2] ASUS 모바일 버전 -->
+  <div class="project-grid">
+    <!-- 왼쪽: 이미지 -->
+    <div class="project-image">
+      <img src="images/asus_mobile.png" alt="ASUS 웹 리디자인 메인화면" loading="lazy">
+    </div>
+
+    <!-- 오른쪽: 정보 -->
+    <div class="project-info">
+      <p class="category">컴퓨터 하드웨어 제조</p>
+      <h3 class="project-title">ASUS</h3>
+      <p class="subtitle">반응형 모바일웹</p>
+
+      <dl class="detail">
+        <dt>기간</dt><dd>2025.09.20 ~ 2025.10.02 (1인 작업 · AI JavaScript 활용)</dd>
+      </dl>
+      <dl class="detail">
+        <dt>사용 프로그램</dt><dd>HTML5, CSS, JavaScript</dd>
+      </dl>
+      <dl class="detail">
+        <dt>제작 페이지</dt><dd>메인페이지</dd>
+      </dl>
+
+      <div class="btn-group">
+        <a href="https://www.figma.com/design/eB8kNnUdDl19xZrr8X4GaN/%EC%A0%9C%EB%AA%A9-%EC%97%86%EC%9D%8C?node-id=2-4&m=dev&t=ZINdLpcxP71OV1Y4-1" class="btn-outline">와이어프레임</a>
+        <a href="#" class="btn-outline">기획서(준비중)</a>
+        <a href="https://ringgo012.dothome.co.kr/" class="btn-outline">결과물</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- [3] ASICS 데스크톱 버전-->
+  <div class="project-grid">
+    <!-- 왼쪽: 이미지 -->
+    <div class="project-image">
+      <img src="images/asics_project.png" alt="ASUS 웹 리디자인 메인화면" loading="lazy">
+    </div>
+    
+
+    <!-- 오른쪽: 정보 -->
+    <div class="project-info">
+      <p class="category">전문 스포츠 브랜드</p>
+      <h3 class="project-title">Asics</h3>
+      <p class="subtitle">반응형 리디자인 사이트</p>
+
+      <dl class="detail">
+        <dt>기간</dt><dd>2025.07.11 ~ 2025.07.25 (1인 작업 · AI JavaScript 활용)</dd>
+      </dl>
+      <dl class="detail">
+        <dt>사용 프로그램</dt><dd>HTML5, CSS, JavaScript</dd>
+      </dl>
+      <dl class="detail">
+        <dt>제작 페이지</dt><dd>메인페이지</dd>
+      </dl>
+
+      <div class="btn-group">
+        <a href="https://www.figma.com/design/XxmscYmM4ZwmwmkbcPbPoh/asics-%EB%A6%AC%EB%89%B4%EC%96%BC?node-id=0-1&m=dev&t=xAUIhadJ0281Pw1z-1" class="btn-outline">와이어프레임</a>
+        <a href="https://www.figma.com/proto/mCSdNMztj7Ue0SxL2oIhqC/%EC%95%84%EC%8B%9D%EC%8A%A4-%EB%A6%AC%EB%89%B4%EC%96%BC-%EA%B8%B0%ED%9A%8D%EC%95%88?node-id=1-1961&t=xAUIhadJ0281Pw1z-0&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A1961" class="btn-outline">기획서</a>
+        <a href="https://ringgo449.dothome.co.kr/" class="btn-outline">결과물</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="webdesign" class="webdesign container" aria-label="웹디자인 포트폴리오">
+  <h2 class="section-title">Promotion</h2>
+  <div class="section-rule"></div>
+
+  <div class="project-grid">
+    <!-- 왼쪽: 이미지 -->
+    <div class="project-image">
+      <img src="images/promotion.png" alt="ASUS 웹 리디자인 메인화면" loading="lazy">
+    </div>
+    
+
+    <!-- 오른쪽: 정보 -->
+    <div class="project-info">
+      <p class="category">광복 80주년 프로모션</p>
+      <h3 class="project-title">걸어가자 역사여행</h3>
+      <p class="subtitle">기획서, 랜딩페이지(AI제작)</p>
+
+      <dl class="detail">
+        <dt>기간</dt><dd>2025.07.29 ~ 2025.08.09 <br> 1인 작업(기획서를 토대로 AI 100%)</dd>
+      </dl>
+      <dl class="detail">
+        <dt>사용 프로그램</dt><dd>ChatGPT, html5, css, javascript</dd>
+      </dl>
+      <dl class="detail">
+        <dt>제작 페이지</dt><dd>메인페이지</dd>
+      </dl>
+
+      <div class="btn-group">
+        <a href="https://www.figma.com/proto/g6pnmzgEytTlbpHxK1dn2i/%EC%A0%9C%EB%AA%A9-%EC%97%86%EC%9D%8C?node-id=1-15&p=f&t=NpWZ4gHHJ49aFgif-0&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A15" class="btn-outline">기획서</a>
+        <a href="https://ringg010.dothome.co.kr/" class="btn-outline">결과물</a>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<section id="webdesign" class="webdesign container" aria-label="웹디자인 포트폴리오">
+  <h2 class="section-title">APP DESIGN</h2>
+  <div class="section-rule"></div>
+
+  <div class="project-grid">
+    <!-- 왼쪽: 이미지 -->
+    <div class="project-image">
+      <img src="images/megabox_project.png" alt="ASUS 웹 리디자인 메인화면" loading="lazy">
+    </div>
+    
+
+    <!-- 오른쪽: 정보 -->
+    <div class="project-info">
+      <p class="category">멀티플렉스 극장</p>
+      <h3 class="project-title">MEGABOX</h3>
+      <p class="subtitle">앱 리디자인</p>
+
+      <dl class="detail">
+        <dt>기간</dt><dd>2025.09.03 ~ 2025.09.18 <br> 2인 작업(디자인 및 구현담당)</dd>
+      </dl>
+      <dl class="detail">
+        <dt>사용 프로그램</dt><dd>photoshop, illustrator, figma</dd>
+      </dl>
+      <dl class="detail">
+        <dt>제작 페이지</dt><dd>메인페이지,이벤트페이지, 상세페이지 외 3장</dd>
+      </dl>
+
+      <div class="btn-group">
+        <a href="https://www.figma.com/design/FHY98g8B5DY2WUg8odOnDl/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0-1&m=dev&t=uahwsf8ojYhpRvB6-1" class="btn-outline">와이어프레임</a>
+        <a href="https://www.figma.com/proto/TkbjfHF7OjPFMyyATqsHgw/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4-%EA%B8%B0%ED%9A%8D%EC%95%88?node-id=1-33&p=f&t=lNdpYjNJAcZK4Ypy-0&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A33" class="btn-outline">기획서</a>
+        <a href="https://www.figma.com/proto/Mq7IJnIYDtBxoYH3TtMyr7/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4?node-id=626-764&t=GXpPGYnLRezwTyl2-0&scaling=scale-down&content-scaling=fixed&page-id=626%3A451&starting-point-node-id=626%3A764&show-proto-sidebar=1" class="btn-outline">결과물</a>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ===== 섹션 4: THANK YOU / CONTACT ===== -->
+<section id="contact" class="thanks container" aria-label="감사 및 연락처">
+  <h2 class="thanks-title">Thank You</h2>
+  <p class="thanks-sub">다재다능 한 퍼블리셔로 성장하고 싶습니다.</p>
+
+  <ul class="contact-list">
+    <li>010-9412-7554</li>
+    <li>skcha93@gmail.com</li>
+  </ul>
+</section>
+
+</body>
+</html>

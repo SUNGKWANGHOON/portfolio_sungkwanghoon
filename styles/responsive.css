@@ -1,0 +1,12 @@
+@charset "utf-8";
+
+/* 데스크톱 레이아웃 전환 */
+@media (min-width: 960px){
+  .about-grid{
+    grid-template-columns: 1fr 1.05fr;   /* 좌:사진 / 우:내용 */
+    gap: clamp(32px, 4vw, 72px);
+  }
+  .about-cols{
+    grid-template-columns: 1fr 1fr;      /* 내용 2열 */
+  }
+}
